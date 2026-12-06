@@ -13,6 +13,7 @@
 		"forceConsistentCasingInFileNames": true,
 		"noErrorTruncation": true,
 		"resolveJsonModule": true,
-		"skipLibCheck": true
+		"skipLibCheck": true,
+		"types": ["jest"]
 	}
 }

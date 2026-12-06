@@ -122,6 +122,11 @@ export class JSONSearchParser<T extends Record<any, any>> extends QueryParser {
 				for (const cond of sortConditions) {
 					const av = a[cond.value];
 					const bv = b[cond.value];
+					const aNull = av === null || av === undefined;
+					const bNull = bv === null || bv === undefined;
+					if (aNull && bNull) continue;
+					if (aNull) return 1;
+					if (bNull) return -1;
 					const result = cond.key === "asc" ? sorter(av, bv) : sorter(bv, av);
 					if (result !== 0) return result;
 				}

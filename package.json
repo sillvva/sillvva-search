@@ -1,6 +1,6 @@
 {
 	"name": "@sillvva/search",
-	"version": "1.0.3",
+	"version": "1.0.4",
 	"description": "A parser and analyzer for advanced search queries, supporting tokenization, abstract syntax tree generation, and condition extraction.",
 	"license": "MIT",
 	"keywords": [
@@ -62,13 +62,13 @@
 	},
 	"devDependencies": {
 		"@types/jest": "^30.0.0",
-		"jest": "^30.0.4",
-		"ts-jest": "^29.4.0",
-		"tsup": "^8.5.0",
+		"jest": "^30.5.2",
+		"ts-jest": "^29.4.15",
+		"tsup": "^9.0.0",
 		"typescript": "^5.8.3"
 	},
 	"dependencies": {
-		"@sillvva/utils": "^0.5.5"
+		"@sillvva/utils": "^0.9.2"
 	},
 	"packageManager": "pnpm@10.12.4"
 }
